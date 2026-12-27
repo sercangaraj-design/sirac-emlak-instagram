@@ -34,16 +34,16 @@ def main():
     if len(et) != 5 or any(not re.fullmatch(r"#\w+", e) for e in et): dur("tam 5 hashtag gerekli")
     ac = f"{v['aciklama'].strip()}\n\n{d.day} {AY[d.month-1]} {d.year} • Sıraç Emlak\n{' '.join(et)}"
     if len(ac) > 2200: dur("açıklama 2200 karakteri aşıyor")
-    font = "".join(f"@font-face{{font-family:M;font-weight:{w};src:url({K.as_uri()}/sablon/font/montserrat-{s}-{w}-normal.woff2);unicode-range:{r}}}"
-        for w in (500, 700, 800) for s, r in (("latin", "U+0000-00FF,U+0131,U+2000-206F"), ("latin-ext", "U+0100-0130,U+0132-02FF,U+20A0-20CF")))
-    css = font + """*{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;background:#0b0b0b;color:#fff;font-family:M;position:relative;overflow:hidden}
-.p{position:absolute;inset:0 0 auto 0;height:640px;background:#191714}.p img{width:100%;height:100%;object-fit:cover;display:block}
-.p:after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0b0bd0,#0b0b0b00 42%,#0b0b0b00 62%,#0b0b0b)}
-.l{position:absolute;top:56px;right:64px;width:290px}.n{position:absolute;top:60px;left:64px;font-size:34px;font-weight:700;color:#e0b64a}
-.c{position:absolute;left:64px;right:64px;top:655px}.t{display:inline-block;background:#e0b64a;color:#0b0b0b;font-weight:800;font-size:28px;padding:12px 24px}
-h1{font-size:70px;line-height:1.12;font-weight:800;margin:28px 0 26px;text-wrap:balance}p{font-size:36px;line-height:1.45;font-weight:500;color:#ececec}
-.f{position:absolute;left:64px;right:64px;bottom:52px;border-top:3px solid #e0b64a;padding-top:24px;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;font-size:27px;font-weight:500;line-height:1.4}
-.f b{color:#e0b64a;font-weight:700;font-size:31px}.f div:last-child{text-align:right;max-width:520px}"""
+    font = "".join(f"@font-face{{font-family:F;font-weight:{w};src:url({K.as_uri()}/sablon/font/figtree-{s}-{w}-normal.woff2);unicode-range:{r}}}"
+        for w in (400, 600, 700) for s, r in (("latin", "U+0000-00FF,U+0131,U+2000-206F"), ("latin-ext", "U+0100-0130,U+0132-02FF,U+20A0-20CF")))
+    css = font + """*{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;background:#0b0b0c;color:#fff;font-family:F;position:relative;overflow:hidden}
+.p{position:absolute;inset:0 0 auto 0;height:690px;background:#141210}.p img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.p:after{content:"";position:absolute;inset:0;background:radial-gradient(520px 260px at 100% 0,#0b0b0ce6 35%,#0b0b0c00),linear-gradient(#0b0b0c00 58%,#0b0b0c 97%)}
+.l{position:absolute;top:48px;right:48px;width:252px}
+.c{position:absolute;left:56px;right:56px;top:676px}.t{color:#f3c55f;font-weight:600;font-size:46px;letter-spacing:.24em;line-height:1.2;white-space:nowrap}
+h1{font-size:92px;line-height:1.08;font-weight:700;letter-spacing:-.015em;margin:26px 0 30px;text-wrap:balance}p{font-size:47px;line-height:1.3;font-weight:400}
+.k{position:absolute;left:56px;right:56px;bottom:200px;font-size:39px;color:#f3c55f;white-space:nowrap}
+.f{position:absolute;left:56px;right:56px;bottom:76px;border-top:3px solid #f3c55f;padding-top:42px;display:flex;justify-content:space-between;font-size:38px;line-height:1.1}"""
     e, url = html.escape, []
     with sync_playwright() as p:
         br = p.chromium.launch(); s = br.new_page(viewport={"width": 1080, "height": 1350})
@@ -52,13 +52,17 @@ h1{font-size:70px;line-height:1.12;font-weight:800;margin:28px 0 26px;text-wrap:
             if f and not (K / f).is_file(): dur(f"fotoğraf yok: {f}")
             ust = f'<img src="{(K/f).as_uri()}">' if f else cizim(i)
             h = g / "_s.html"
-            h.write_text(f"""<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><style>{css}</style><body><div class="p">{ust}</div><img class="l" src="{K.as_uri()}/sablon/logo.png"><div class="n">{i} / 7</div>
-<div class="c"><div class="t">{e(b['etiket'])}</div><h1>{e(b['baslik'])}</h1><p>{e(b['metin'])}</p></div>
-<div class="f"><div><b>@edirnesiracemlak</b><br>{d.day} {AY[d.month-1]} {d.year}</div><div>Kaynak:<br>{e(b['kaynak'])}</div></div></body></html>""", "utf-8")
+            h.write_text(f"""<!DOCTYPE html><html lang="tr"><meta charset="utf-8"><style>{css}</style><body><div class="p">{ust}</div><img class="l" src="{K.as_uri()}/sablon/logo.png">
+<div class="c"><div class="t">{e(b['etiket'])}</div><h1>{e(b['baslik'])}</h1><p>{e(b['metin'])}</p></div><div class="k">{e(b['kaynak'])}</div>
+<div class="f"><div>@edirnesiracemlak</div><div>{d:%d.%m.%Y}</div></div></body></html>""", "utf-8")
             s.goto(h.as_uri()); s.evaluate("document.fonts.ready")
-            sigdi = s.evaluate("""()=>{const c=document.querySelector('.c'),f=document.querySelector('.f'),h=document.querySelector('h1'),p=document.querySelector('p');
-              let a=70,b=36;const ok=()=>c.getBoundingClientRect().bottom<=f.getBoundingClientRect().top-28&&h.scrollWidth<=h.clientWidth;
-              while(!ok()&&(a>50||b>30)){if(a>50)a-=2;if(b>30&&a<62)b-=1;h.style.fontSize=a+'px';p.style.fontSize=b+'px'}return ok()}""")
+            sigdi = s.evaluate("""()=>{const q=x=>document.querySelector(x),c=q('.c'),k=q('.k'),h=q('h1'),p=q('p'),t=q('.t');
+              let e=46;while(t.scrollWidth>t.clientWidth&&e>30){e-=2;t.style.fontSize=e+'px'}
+              let a=92,b=47;const satir=()=>Math.round(h.offsetHeight/(a*1.08)),sig=()=>c.getBoundingClientRect().bottom<=k.getBoundingClientRect().top-24&&h.scrollWidth<=h.clientWidth&&satir()<=2;
+              while(satir()>1&&a>80){a-=2;h.style.fontSize=a+'px'}
+              if(satir()>1){a=80;h.style.fontSize='80px'}
+              while(!sig()&&(a>60||b>36)){if(a>60)a-=2;if(b>36)b-=1;h.style.fontSize=a+'px';p.style.fontSize=b+'px'}
+              return sig()&&k.scrollWidth<=k.clientWidth&&t.scrollWidth<=t.clientWidth}""")
             if not sigdi: dur(f"{i}. görselin yazısı sığmıyor, kısaltın")
             j = g / f"{i:02d}.jpg"; s.screenshot(path=str(j), type="jpeg", quality=92)
             url.append(f"{HAM}gunler/{t}/{j.name}?v={hashlib.sha256(j.read_bytes()).hexdigest()[:10]}")
