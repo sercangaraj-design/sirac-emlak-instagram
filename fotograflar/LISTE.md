@@ -17,3 +17,7 @@ Hepsi yapay zekâ ile üretilmiş temsilî görsellerdir; belirli bir satılık 
 - `kapida-anahtar.jpg`: ev güvenliği, taşınma, kiralama, ilk ev
 - `muhurlu-resmi-evrak.jpg`: tapu, resmî belge, vekâlet, noter, yönetmelik
 - `sehir-manzarali-salon.jpg`: ev bakımı, yaşam, sigorta, DASK, enerji
+- `edirne-eski-cami.jpg`: Edirne haberleri, Edirne merkez ve tarihî doku
+- `edirne-tarihi-kopru-1.jpg`: Edirne, Meriç ve Tunca, taşkın riski, ulaşım
+- `edirne-tarihi-kopru-2.jpg`: Edirne, Meriç ve Tunca, taşkın riski, ulaşım
+- `edirne-selimiye-gece.jpg`: Edirne haberleri, Edirne konut piyasası, tarihî/tescilli yapı
