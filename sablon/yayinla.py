@@ -44,7 +44,10 @@ def hesap():
 
 def main():
     if sys.argv[1:] == ["test"]:
-        hesap(); return print("Bağlantı tamam: @edirnesiracemlak. Paylaşım yapılmadı.")
+        ben = hesap()
+        # yayınlanmayan bir taslak: yalnızca paylaşma iznini dener, Instagram kendiliğinden siler
+        hazir(ig(f"{ben}/media", image_url=HAM.replace("gunler/", "sablon/deneme.jpg"), is_carousel_item="true")["id"])
+        return print("Bağlantı ve paylaşma izni tamam: @edirnesiracemlak. Paylaşım yapılmadı.")
     git("pull", "--rebase", "origin", "main")
     an = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3)))
     t = os.environ.get("TARIH") or an.strftime("%Y-%m-%d"); saat = int(os.environ.get("SAAT") or an.hour)
