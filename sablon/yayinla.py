@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Onaylı günlük gönderiyi Instagram'da bir kez paylaşır. 'test' ile yalnızca bağlantıyı dener."""
+import json, os, re, sys, time, datetime, pathlib, subprocess, urllib.request, urllib.parse, urllib.error
+K = pathlib.Path(os.environ.get("KLASOR") or pathlib.Path(__file__).resolve().parent.parent)
+IG = os.environ.get("IG_ADRES", "https://graph.instagram.com/v27.0")
+HAM = "https://raw.githubusercontent.com/sercangaraj-design/sirac-emlak-instagram/main/gunler/"
+BEKLE = float(os.environ.get("BEKLE", "10"))
+ANAHTAR = os.environ.get("IG_TOKEN", "").strip()
+
+class Dur(Exception): pass
+
+def ig(yol, **veri):
+    d = urllib.parse.urlencode(veri).encode() if veri else None
+    r = urllib.request.Request(f"{IG}/{yol}", d, {"Authorization": "Bearer " + ANAHTAR})
+    try:
+        with urllib.request.urlopen(r, timeout=60) as c: return json.load(c)
+    except urllib.error.HTTPError as e:
+        try: m = json.load(e)["error"]["message"]
+        except Exception: m = "ayrıntı yok"
+        raise Dur(f"Instagram {e.code}: {str(m).replace(ANAHTAR, '***')[:300]}")
+
+def git(*a):
+    r = subprocess.run(["git", "-C", str(K), *a], capture_output=True, text=True)
+    if r.returncode: raise Dur(f"git {a[0]} başarısız")
+
+def kaydet(dosya, veri, mesaj):
+    dosya.write_text(json.dumps(veri, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    git("add", str(dosya)); git("commit", "-m", mesaj); git("push", "origin", "HEAD:main")
+
+def hazir(kimlik):
+    for _ in range(30):
+        s = ig(f"{kimlik}?fields=status_code").get("status_code")
+        if s == "FINISHED": return
+        if s in ("ERROR", "EXPIRED"): raise Dur("Instagram görseli işleyemedi")
+        time.sleep(BEKLE)
+    raise Dur("Instagram görselleri zamanında hazırlamadı")
+
+def hesap():
+    if not ANAHTAR: raise Dur("IG_TOKEN anahtarı GitHub'a girilmemiş")
+    h = ig("me?fields=user_id,username")
+    if str(h.get("username", "")).lower() != "edirnesiracemlak": raise Dur("Bağlı hesap @edirnesiracemlak değil")
+    return str(h.get("user_id") or h["id"])
+
+def main():
+    if sys.argv[1:] == ["test"]:
+        hesap(); return print("Bağlantı tamam: @edirnesiracemlak. Paylaşım yapılmadı.")
+    git("pull", "--rebase", "origin", "main")
+    an = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3)))
+    t = os.environ.get("TARIH") or an.strftime("%Y-%m-%d"); saat = int(os.environ.get("SAAT") or an.hour)
+    g = K / "gunler" / t; f = g / "gonderi.json"; kilit = g / "yayin.json"
+    if not 10 <= saat < 22: return print("Paylaşım saati değil (10.00-22.00).")
+    if not f.exists(): return print("Bugünün gönderisi yok.")
+    v = json.loads(f.read_text("utf-8"))
+    if v.get("onay") is not True: return print("Onay bekleniyor.")
+    if kilit.exists(): return print("Bugün zaten paylaşıldı ya da denendi.")
+    u, ac = v["gorseller"], v["aciklama"]
+    if v["tarih"] != t: raise Dur("Gönderi tarihi bugün değil")
+    if len(u) != 7 or any(not x.startswith(f"{HAM}{t}/{i:02d}.jpg?v=") for i, x in enumerate(u, 1)): raise Dur("Görsel adresleri hatalı")
+    if not ac.strip() or len(ac) > 2200 or len(re.findall(r"#\w+", ac)) != 5: raise Dur("Açıklama ya da hashtag hatalı")
+    ben = hesap()
+    duz = lambda s: " ".join(str(s or "").split())
+    m = ig(f"{ben}/media?fields=id,caption&limit=25").get("data")
+    if not isinstance(m, list): raise Dur("Son paylaşımlar okunamadı")
+    if any(duz(x.get("caption")) == duz(ac) for x in m): return print("Aynı gönderi Instagram'da zaten var.")
+    ids = [ig(f"{ben}/media", image_url=x, is_carousel_item="true")["id"] for x in u]
+    for i in ids: hazir(i)
+    album = ig(f"{ben}/media", media_type="CAROUSEL", children=",".join(ids), caption=ac)["id"]
+    hazir(album)
+    kaydet(kilit, {"durum": "basladi", "zaman": an.isoformat(timespec="seconds")}, f"{t} yayın başladı")  # kilit: önce kaydet, sonra yayınla
+    p = ig(f"{ben}/media_publish", creation_id=album)["id"]
+    print("Paylaşıldı.")
+    try: kaydet(kilit, {"durum": "yayinlandi", "gonderi": p, "zaman": an.isoformat(timespec="seconds")}, f"{t} yayınlandı")
+    except Dur as e: print("Uyarı: kayıt güncellenemedi:", e)
+
+if __name__ == "__main__":
+    try: main()
+    except Exception as e:
+        ms = str(e) if isinstance(e, Dur) else type(e).__name__
+        print("HATA:", ms)
+        if os.environ.get("HATA_DOSYASI"): pathlib.Path(os.environ["HATA_DOSYASI"]).write_text(ms, "utf-8")
+        sys.exit(1)

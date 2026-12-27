@@ -1,0 +1,38 @@
+name: Instagram paylaşımı
+on:
+  schedule: # saatler UTC; Türkiye 10.03, 10.33, 11.03, 12.03
+    - cron: "3,33 7 * * *"
+    - cron: "3 8,9 * * *"
+  push:
+    branches: [main]
+    paths: ["gunler/*/gonderi.json"]
+  workflow_dispatch: # elle çalıştırma yalnızca bağlantıyı dener, paylaşmaz
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Çalıştır
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          HATA_DOSYASI: ${{ runner.temp }}/hata.txt
+        run: |
+          git config user.name "sirac-emlak-otomasyon"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 sablon/yayinla.py ${{ github.event_name == 'workflow_dispatch' && 'test' || '' }}
+      - name: Hata bildirimi
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { echo "Instagram paylaşımı durdu: $(cat "$RUNNER_TEMP/hata.txt" 2>/dev/null || echo bilinmeyen hata)"; echo; echo "Önce Instagram hesabına bakın, sonra Claude'a yazın."; } > "$RUNNER_TEMP/m.txt"
+          gh issue create -R "$GITHUB_REPOSITORY" --title "Paylaşım durdu" --body-file "$RUNNER_TEMP/m.txt" --assignee "$GITHUB_REPOSITORY_OWNER"
