@@ -37,8 +37,8 @@ def main():
     font = "".join(f"@font-face{{font-family:F;font-weight:{w};src:url({K.as_uri()}/sablon/font/figtree-{s}-{w}-normal.woff2);unicode-range:{r}}}"
         for w in (400, 600, 700) for s, r in (("latin", "U+0000-00FF,U+0131,U+2000-206F"), ("latin-ext", "U+0100-0130,U+0132-02FF,U+20A0-20CF")))
     css = font + """*{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;background:#0b0b0c;color:#fff;font-family:F;position:relative;overflow:hidden}
-.p{position:absolute;inset:0 0 auto 0;height:690px;background:#141210}.p img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
-.p:after{content:"";position:absolute;inset:0;background:radial-gradient(520px 260px at 100% 0,#0b0b0ce6 35%,#0b0b0c00),linear-gradient(#0b0b0c00 58%,#0b0b0c 97%)}
+.p{position:absolute;inset:0 0 auto 0;height:740px;background:#141210}.p img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.p:after{content:"";position:absolute;inset:0;background:radial-gradient(560px 290px at 100% 0,#0b0b0cf0 38%,#0b0b0c00),linear-gradient(#0b0b0c00 62%,#0b0b0cd8 88%,#0b0b0c 97%)}
 .l{position:absolute;top:48px;right:48px;width:252px}
 .c{position:absolute;left:56px;right:56px;top:676px}.t{color:#f3c55f;font-weight:600;font-size:46px;letter-spacing:.24em;line-height:1.2;white-space:nowrap}
 h1{font-size:92px;line-height:1.08;font-weight:700;letter-spacing:-.015em;margin:26px 0 30px;text-wrap:balance}p{font-size:47px;line-height:1.3;font-weight:400}
@@ -56,6 +56,7 @@ h1{font-size:92px;line-height:1.08;font-weight:700;letter-spacing:-.015em;margin
 <div class="c"><div class="t">{e(b['etiket'])}</div><h1>{e(b['baslik'])}</h1><p>{e(b['metin'])}</p></div><div class="k">{e(b['kaynak'])}</div>
 <div class="f"><div>@edirnesiracemlak</div><div>{d:%d.%m.%Y}</div></div></body></html>""", "utf-8")
             s.goto(h.as_uri()); s.evaluate("document.fonts.ready")
+            if not s.evaluate("()=>document.querySelector('.l').naturalWidth>0"): dur("logo yüklenemedi")
             sigdi = s.evaluate("""()=>{const q=x=>document.querySelector(x),c=q('.c'),k=q('.k'),h=q('h1'),p=q('p'),t=q('.t');
               let e=46;while(t.scrollWidth>t.clientWidth&&e>30){e-=2;t.style.fontSize=e+'px'}
               let a=92,b=47;const satir=()=>Math.round(h.offsetHeight/(a*1.08)),sig=()=>c.getBoundingClientRect().bottom<=k.getBoundingClientRect().top-24&&h.scrollWidth<=h.clientWidth&&satir()<=2;
