@@ -2,8 +2,9 @@
 """Onaylı günlük gönderiyi Instagram'da bir kez paylaşır. 'test' ile yalnızca bağlantıyı dener."""
 import json, os, re, sys, time, datetime, pathlib, subprocess, urllib.request, urllib.parse, urllib.error
 K = pathlib.Path(os.environ.get("KLASOR") or pathlib.Path(__file__).resolve().parent.parent)
-IG = os.environ.get("IG_ADRES", "https://graph.instagram.com/v27.0")
+IG = os.environ.get("IG_ADRES", "https://graph.facebook.com/v26.0")
 HAM = "https://raw.githubusercontent.com/sercangaraj-design/sirac-emlak-instagram/main/gunler/"
+SAYFA = "1316783731524264"  # Sıraç Emlak Facebook sayfası (Instagram buna bağlı)
 BEKLE = float(os.environ.get("BEKLE", "10"))
 ANAHTAR = os.environ.get("IG_TOKEN", "").strip()
 
@@ -37,9 +38,9 @@ def hazir(kimlik):
 
 def hesap():
     if not ANAHTAR: raise Dur("IG_TOKEN anahtarı GitHub'a girilmemiş")
-    h = ig("me?fields=user_id,username")
+    h = ig(f"{SAYFA}?fields=instagram_business_account{{id,username}}").get("instagram_business_account") or {}
     if str(h.get("username", "")).lower() != "edirnesiracemlak": raise Dur("Bağlı hesap @edirnesiracemlak değil")
-    return str(h.get("user_id") or h["id"])
+    return str(h["id"])
 
 def main():
     if sys.argv[1:] == ["test"]:
