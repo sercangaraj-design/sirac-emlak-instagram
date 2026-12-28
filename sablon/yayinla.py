@@ -52,6 +52,11 @@ def main():
     an = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3)))
     t = os.environ.get("TARIH") or an.strftime("%Y-%m-%d"); saat = int(os.environ.get("SAAT") or an.hour)
     g = K / "gunler" / t; f = g / "gonderi.json"; kilit = g / "yayin.json"
+    if saat in (8, 9) and os.environ.get("BEKLET") and f.exists() and json.loads(f.read_text("utf-8")).get("onay") is True:
+        kalan = (an.replace(hour=10, minute=0, second=5, microsecond=0) - an).total_seconds()
+        print(f"Onaylı. Saat 10.00 bekleniyor ({int(kalan // 60)} dakika).", flush=True)
+        time.sleep(max(0, float(os.environ.get("KALAN") or kalan))); saat = 10
+        git("pull", "--rebase", "origin", "main")  # beklerken onay geri alınmış ya da içerik değişmiş olabilir
     if not 10 <= saat < 22: return print("Paylaşım saati değil (10.00-22.00).")
     if not f.exists(): return print("Bugünün gönderisi yok.")
     v = json.loads(f.read_text("utf-8"))

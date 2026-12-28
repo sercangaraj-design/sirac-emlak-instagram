@@ -16,7 +16,7 @@ concurrency:
 jobs:
   yayinla:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,6 +25,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           HATA_DOSYASI: ${{ runner.temp }}/hata.txt
+          BEKLET: ${{ github.event_name == 'push' && '1' || '' }}
         run: |
           git config user.name "sirac-emlak-otomasyon"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
