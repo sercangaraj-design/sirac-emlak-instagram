@@ -1,9 +1,9 @@
 {
- "aciklama": "Edirne’de kasımda 562 ev satıldı. Peki sizce bu yıl ev almak için doğru zaman mı?\n\nUzunköprü TOKİ kurası, kira zammı sınırı, tapuda güvenli ödeme ve 2027 vergi oranı için kaydırın.\n\nSiz ev mi arıyorsunuz, yoksa satmayı mı düşünüyorsunuz? Yorumlara yazın.",
+ "aciklama": "Edirne’de kasımda 562 ev satıldı. Peki sizce bu yıl ev almak için doğru zaman mı?\n\nTapu harcı, kira zammı sınırı, tapuda güvenli ödeme ve 2027 vergi oranı için kaydırın.\n\nSiz ev mi arıyorsunuz, yoksa satmayı mı düşünüyorsunuz? Yorumlara yazın.",
  "etiketler": [
   "#edirne",
   "#edirneemlak",
-  "#uzunköprü",
+  "#tapuharcı",
   "#konutkredisi",
   "#tapu"
  ],
@@ -17,12 +17,12 @@
    "fotograf": "fotograflar/edirne-selimiye-gece.jpg"
   },
   {
-   "etiket": "TOKİ UZUNKÖPRÜ",
-   "baslik": "Kura yarın 14.00’te",
-   "metin": "Uzunköprü’de 8 konut için 319 asil hak sahibi kuraya girecek. 29 Aralık’ta TOKİ’nin YouTube kanalında canlı.",
-   "kaynak": "TOKİ • Uzunköprü Kurası",
-   "kaynak_url": "https://www.batiekspres.com/edirne/toki-den-edirne-merkez-ve-uzunkopru-ye-yeni-adim-230726",
-   "fotograf": "fotograflar/toplu-konut-insaati.jpg"
+   "etiket": "TAPU HARCI",
+   "baslik": "Tapu harcını kim öder?",
+   "metin": "Alıcı %2, satıcı %2 öder. 3 milyon TL’ye satılan bir evde bu, iki taraf için ayrı ayrı 60.000 TL demek.",
+   "kaynak": "Gelir İdaresi • Tapu Harcı",
+   "kaynak_url": "https://www.alomaliye.com/2026/07/09/gibden-gayrimenkul-alim-satiminda-tapu-harci-uyarisi/",
+   "fotograf": "fotograflar/hesap-makinesi-kalem.jpg"
   },
   {
    "etiket": "KİRA ARTIŞI",
