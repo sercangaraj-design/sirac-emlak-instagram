@@ -1,0 +1,68 @@
+{
+ "aciklama": "Edirne’de kasımda 562 ev satıldı. Peki sizce bu yıl ev almak için doğru zaman mı?\n\nUzunköprü TOKİ kurası, kira zammı sınırı, tapuda güvenli ödeme ve 2027 vergi oranı için kaydırın.\n\nSiz ev mi arıyorsunuz, yoksa satmayı mı düşünüyorsunuz? Yorumlara yazın.",
+ "etiketler": [
+  "#edirne",
+  "#edirneemlak",
+  "#uzunköprü",
+  "#konutkredisi",
+  "#tapu"
+ ],
+ "bilgiler": [
+  {
+   "etiket": "EDİRNE KONUT PİYASASI",
+   "baslik": "Edirne’de 562 ev satıldı",
+   "metin": "Kasım ayında satılan evlerin 343’ü ikinci el, 219’u sıfırdı. 82’si ise kredili alındı.",
+   "kaynak": "TÜİK • Kasım 2026",
+   "kaynak_url": "https://www.cnnturk.com/yerel-haberler/edirne/edirnede-kasimda-562-konut-85-isyeri-satildi-3508459",
+   "fotograf": "fotograflar/edirne-selimiye-gece.jpg"
+  },
+  {
+   "etiket": "TOKİ UZUNKÖPRÜ",
+   "baslik": "Kura yarın 14.00’te",
+   "metin": "Uzunköprü’de 8 konut için 319 asil hak sahibi kuraya girecek. 29 Aralık’ta TOKİ’nin YouTube kanalında canlı.",
+   "kaynak": "TOKİ • Uzunköprü Kurası",
+   "kaynak_url": "https://www.batiekspres.com/edirne/toki-den-edirne-merkez-ve-uzunkopru-ye-yeni-adim-230726",
+   "fotograf": "fotograflar/toplu-konut-insaati.jpg"
+  },
+  {
+   "etiket": "KİRA ARTIŞI",
+   "baslik": "Kira zammında sınır %31,13",
+   "metin": "Sözleşmesi aralıkta yenilenen konut kiralarında uygulanabilecek en yüksek artış oranı bu. Ocak oranı ay başında belli olacak.",
+   "kaynak": "TÜİK • TÜFE Kasım 2026",
+   "kaynak_url": "https://www.alomaliye.com/2026/12/03/enflasyon-rakamlari-tufe-kasim-2026/",
+   "fotograf": "fotograflar/sozlesme-dolma-kalem.jpg"
+  },
+  {
+   "etiket": "TAPUDA GÜVENLİ ÖDEME",
+   "baslik": "Paranız tapuyla el değişsin",
+   "metin": "Güvenli Ödeme Sistemi’nde para, tapu devri bitene kadar korunur. 1 Aralık’ta başladı, şimdilik isteğe bağlı.",
+   "kaynak": "Ticaret Bakanlığı • TKGM",
+   "kaynak_url": "https://www.propertyturkeyistanbul.com/tr/post/guvenli-odeme-sistemi-nedir/",
+   "fotograf": "fotograflar/anahtar-deri-dosya.jpg"
+  },
+  {
+   "etiket": "2027 VERGİ VE HARÇLAR",
+   "baslik": "Yeni yıl oranı: %27,83",
+   "metin": "Yeniden değerleme oranı Resmî Gazete’de yayımlandı. 2027’de birçok vergi ve harç bu orana göre güncellenecek.",
+   "kaynak": "Resmî Gazete • 24.11.2026",
+   "kaynak_url": "https://www.turmob.org.tr/arsiv/mbs/resmigazete/33440-vuk-599.pdf",
+   "fotograf": "fotograflar/muhurlu-resmi-evrak.jpg"
+  },
+  {
+   "etiket": "ÖRNEK KREDİ HESABI",
+   "baslik": "1 milyonun taksiti ne?",
+   "metin": "Aylık %2,89 faiz ve 120 ay vadede taksit yaklaşık 29.880 TL. Masraflar hariç örnek hesaptır, bankaya göre değişir.",
+   "kaynak": "Örnek hesap • 120 ay",
+   "kaynak_url": "https://www.hesapkurdu.com/konut-kredisi",
+   "fotograf": "fotograflar/ev-maketi-altin-para.jpg"
+  },
+  {
+   "etiket": "SIRAÇ EMLAK",
+   "baslik": "Kaydet, lazım olur",
+   "metin": "Edirne’de ev arayan bir arkadaşına gönder. Emlak haberlerini kaçırmamak için bizi takip et.",
+   "kaynak": "Sıraç Emlak • Edirne",
+   "kaynak_url": "https://www.instagram.com/edirnesiracemlak/",
+   "fotograf": "fotograflar/anahtar-uzatan-el.jpg"
+  }
+ ]
+}
