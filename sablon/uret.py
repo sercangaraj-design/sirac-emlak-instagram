@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Kullanım: python3 sablon/uret.py 2026-12-28
-gunler/<tarih>/icerik.json -> 01.jpg..07.jpg + gonderi.json (onay: false)"""
+gunler/<tarih>/icerik.json -> 01.jpg..07.jpg + gonderi.json (onay: false)
+Son dakika (tek görsel): python3 sablon/uret.py 2027-01-21-sondakika"""
 import json, sys, html, hashlib, datetime, pathlib, re
 from playwright.sync_api import sync_playwright
 K = pathlib.Path(__file__).resolve().parent.parent
@@ -23,10 +24,10 @@ def cizim(i):
 
 def main():
     if len(sys.argv) != 2: dur("tarih verin, örn. 2026-12-28")
-    t = sys.argv[1]; d = datetime.date.fromisoformat(t); g = K / "gunler" / t
+    t = sys.argv[1]; son = t.endswith("-sondakika"); adet = 1 if son else 7; d = datetime.date.fromisoformat(t[:10]); g = K / "gunler" / t
     v = json.loads((g / "icerik.json").read_text("utf-8")); B = v["bilgiler"]
-    if len(B) != 7: dur("tam 7 bilgi gerekli")
-    if len({b["baslik"].strip().lower() for b in B}) != 7: dur("başlıklar birbirinden farklı olmalı")
+    if len(B) != adet: dur(f"tam {adet} bilgi gerekli")
+    if len({b["baslik"].strip().lower() for b in B}) != adet: dur("başlıklar birbirinden farklı olmalı")
     for b in B:
         for a in ("etiket", "baslik", "metin", "kaynak", "kaynak_url"):
             if not str(b.get(a, "")).strip(): dur(f"{b.get('baslik')}: {a} boş")
@@ -69,6 +70,6 @@ h1{font-size:92px;line-height:1.08;font-weight:700;letter-spacing:-.015em;margin
             url.append(f"{HAM}gunler/{t}/{j.name}?v={hashlib.sha256(j.read_bytes()).hexdigest()[:10]}")
             h.unlink()
         br.close()
-    (g / "gonderi.json").write_text(json.dumps({"tarih": t, "onay": False, "aciklama": ac, "gorseller": url}, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    (g / "gonderi.json").write_text(json.dumps({"tarih": t[:10], "onay": False, "aciklama": ac, "gorseller": url}, ensure_ascii=False, indent=1) + "\n", "utf-8")
     print("Tamam:", g)
 main()
