@@ -1,0 +1,68 @@
+{
+ "aciklama": "Edirne’ye 372 yeni TOKİ konutu geliyor.\n\nTek evi olana kredi kolaylığı, TOKİ kiralık konut, depozito sınırı ve kirada 5 yıl kuralı için kaydırın.\n\nSiz kiracı mısınız, ev sahibi mi? Yorumlara yazın.",
+ "etiketler": [
+  "#edirne",
+  "#edirneemlak",
+  "#toki",
+  "#kiracıhakları",
+  "#konutkredisi"
+ ],
+ "bilgiler": [
+  {
+   "etiket": "EDİRNE • TOKİ",
+   "baslik": "Edirne’ye 372 yeni konut",
+   "metin": "TOKİ, Yeniimaret’te 372 konut yapacak. Yer tesliminden sonra inşaatın 500 günde bitmesi öngörülüyor.",
+   "kaynak": "TOKİ • Edirne Merkez İhalesi",
+   "kaynak_url": "https://www.gundemedirne.com/edirne-nin-yeni-gelisim-merkezi-yeniimaret-oluyor/32874",
+   "fotograf": "fotograflar/edirne-tarihi-kopru-1.jpg"
+  },
+  {
+   "etiket": "KONUT KREDİSİ",
+   "baslik": "Tek evi olana kolaylık",
+   "metin": "Kredi tutarını %75 düşüren kural artık ailede en az 2 ev varsa uygulanıyor. Eskiden 1 ev yetiyordu.",
+   "kaynak": "BDDK • 19 Kasım 2026 kararı",
+   "kaynak_url": "https://www.cnnturk.com/ekonomi/bddkdan-konut-kredisi-karari-iki-ve-uzeri-konutu-olanlara-yuzde-75-siniri-3495887",
+   "fotograf": "fotograflar/banka-sutunlari-gece.jpg"
+  },
+  {
+   "etiket": "TOKİ KİRALIK KONUT",
+   "baslik": "İlk 12 ay zam yok",
+   "metin": "TOKİ’nin kiralık sosyal konutlarında kira, bölgedeki piyasanın altında olacak ve ilk yıl artırılmayacak.",
+   "kaynak": "Resmî Gazete • 4 Aralık 2026",
+   "kaynak_url": "https://www.eskisehirhaber.com/tokide-ilk-12-ay-kira-artisi-yok-yeni-sart-aciklandi",
+   "fotograf": "fotograflar/kapida-anahtar.jpg"
+  },
+  {
+   "etiket": "EMLAK VERGİSİ",
+   "baslik": "Emekli vergi öder mi?",
+   "metin": "Tek evi 200 m²’yi geçmeyen ve başka geliri olmayan emekli emlak vergisi ödemez. Belediyeye form vermek gerekir.",
+   "kaynak": "Emlak Vergisi Kanunu • Madde 8",
+   "kaynak_url": "https://www.hasretgazetesi.com.tr/bu-sartlari-tasiyan-2027de-emlak-vergisi-odemeyecek",
+   "fotograf": "fotograflar/modern-apartman-gece.jpg"
+  },
+  {
+   "etiket": "KİRACI HAKLARI",
+   "baslik": "Depozito en fazla kaç kira?",
+   "metin": "Ev sahibi en fazla 3 aylık kira kadar depozito isteyebilir. 15.000 TL kirada bu en çok 45.000 TL eder.",
+   "kaynak": "Türk Borçlar Kanunu • Madde 342",
+   "kaynak_url": "https://www.bugunkocaeli.com.tr/2027de-herkesin-bilmesi-gereken-haklar-iste-vatandasin-41-hak-rehberi",
+   "fotograf": "fotograflar/sozlesme-imzalayan-el.jpg"
+  },
+  {
+   "etiket": "5 YIL KURALI",
+   "baslik": "5 yılda kira değişir mi?",
+   "metin": "Kiracı 5 yılı doldurduysa hâkim, emsal kiralara bakarak artış sınırından farklı bir bedel belirleyebilir.",
+   "kaynak": "Türk Borçlar Kanunu • Madde 344",
+   "kaynak_url": "https://www.bugunkocaeli.com.tr/2027de-herkesin-bilmesi-gereken-haklar-iste-vatandasin-41-hak-rehberi",
+   "fotograf": "fotograflar/hakim-tokmagi-kitap.jpg"
+  },
+  {
+   "etiket": "SIRAÇ EMLAK",
+   "baslik": "Bir kiracıya gönder",
+   "metin": "Bu bilgiler bir arkadaşının işine yarayabilir. Kaydet, gönder, Edirne emlak haberleri için bizi takip et.",
+   "kaynak": "Sıraç Emlak • Edirne",
+   "kaynak_url": "https://www.instagram.com/edirnesiracemlak/",
+   "fotograf": "fotograflar/anahtar-teslimi-iki-el.jpg"
+  }
+ ]
+}
