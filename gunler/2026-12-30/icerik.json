@@ -1,0 +1,68 @@
+{
+ "aciklama": "Edirne ve çevresinde ev fiyatları bir yılda ne kadar arttı?\n\nUzunköprü TOKİ kurası, DASK’ta yeni sınır, kira geliri vergisi ve krediyi erken kapatma için kaydırın.\n\n2027’de ev almayı düşünüyor musunuz? Yorumlara yazın.",
+ "etiketler": [
+  "#edirne",
+  "#edirneemlak",
+  "#uzunköprü",
+  "#dask",
+  "#konutkredisi"
+ ],
+ "bilgiler": [
+  {
+   "etiket": "EDİRNE VE ÇEVRESİ",
+   "baslik": "Ev fiyatı ne kadar arttı?",
+   "metin": "Edirne, Kırklareli ve Tekirdağ’da ev fiyatları kasımda yıllık %10,5 arttı. Türkiye ortalaması ise %19,5.",
+   "kaynak": "TCMB • Kasım 2026",
+   "kaynak_url": "https://tcmb.gov.tr/wps/wcm/connect/8bbac42a-c854-4c58-8b0c-e7e55c35ec2d/KFE.pdf?CACHEID=&MOD=AJPERES",
+   "fotograf": "fotograflar/edirne-eski-cami.jpg"
+  },
+  {
+   "etiket": "UZUNKÖPRÜ • TOKİ",
+   "baslik": "8 konuta 319 aday",
+   "metin": "Mescit Mahallesi’ndeki 8 konutun kura günü 29 Aralık’tı. Listede ilk kurada ev çıkmayan 319 hak sahibi vardı.",
+   "kaynak": "TOKİ • Uzunköprü Kurası",
+   "kaynak_url": "https://www.batiekspres.com/edirne/toki-den-edirne-merkez-ve-uzunkopru-ye-yeni-adim-230726",
+   "fotograf": "fotograflar/toplu-konut-insaati.jpg"
+  },
+  {
+   "etiket": "DEPREM SİGORTASI",
+   "baslik": "DASK’ta yeni üst sınır",
+   "metin": "1 Ocak’ta en yüksek teminat 2.682.774 TL oluyor. Örnek: 100 m² betonarme evde teminat 1.265.500 TL.",
+   "kaynak": "DASK • Ocak 2027",
+   "kaynak_url": "https://www.endeks24.com/dask-ta-ust-sinir-2-68-milyon-liraya-cikiyor-suren-policeye-ek-prim-yok",
+   "fotograf": "fotograflar/sehir-manzarali-salon.jpg"
+  },
+  {
+   "etiket": "KİRA GELİRİ VERGİSİ",
+   "baslik": "Ev sahibi, sınır 58.000 TL",
+   "metin": "2026’da konuttan toplam 58.000 TL’den fazla kira aldıysanız Mart 2027’de beyanname vermeniz gerekir.",
+   "kaynak": "Gelir İdaresi • Kira Geliri",
+   "kaynak_url": "https://www.muhasebenews.com/2026-yili-konut-kira-geliri-istisnasi-58-000-tl/",
+   "fotograf": "fotograflar/hesap-makinesi-kalem.jpg"
+  },
+  {
+   "etiket": "KİRADAN ÇIKARKEN",
+   "baslik": "15 gün kuralını unutma",
+   "metin": "Süreli sözleşmede çıkacak kiracı, bitişten en az 15 gün önce haber vermeli. Yoksa sözleşme 1 yıl uzar.",
+   "kaynak": "Türk Borçlar Kanunu • Madde 347",
+   "kaynak_url": "https://or.av.tr/mevzuat/tbk-madde-347-bildirim-yoluyla-genel-olarak/",
+   "fotograf": "fotograflar/sozlesme-dolma-kalem.jpg"
+  },
+  {
+   "etiket": "KREDİYİ ERKEN KAPATMA",
+   "baslik": "Banka ceza alabilir mi?",
+   "metin": "Sabit faizli kredide, sözleşmede yazıyorsa evet. Kalan vade 36 ayı aşarsa en çok %2, aşmazsa en çok %1.",
+   "kaynak": "6502 sayılı Kanun • Madde 37",
+   "kaynak_url": "https://emrahkaratay.av.tr/konut-kredisi-erken-odeme-tazminati/",
+   "fotograf": "fotograflar/ev-maketi-altin-para.jpg"
+  },
+  {
+   "etiket": "SIRAÇ EMLAK",
+   "baslik": "Yeni yıla hazır mısın?",
+   "metin": "Bu bilgileri kaydet, ev sahibi ya da kiracı bir arkadaşına gönder. 2027’de de yanındayız, takip et.",
+   "kaynak": "Sıraç Emlak • Edirne",
+   "kaynak_url": "https://www.instagram.com/edirnesiracemlak/",
+   "fotograf": "fotograflar/anahtar-uzatan-el.jpg"
+  }
+ ]
+}
