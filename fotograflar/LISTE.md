@@ -1,5 +1,6 @@
 # Fotoğraf listesi
 Hepsi yapay zekâ ile üretilmiş temsilî görsellerdir; belirli bir satılık ya da kiralık ev gibi sunulmaz.
+Kural (kullanıcı isteği): her gün farklı görsel. Son 4 günün icerik.json dosyalarında kullanılan fotoğrafı tekrar seçme; en uzun süredir kullanılmayanı tercih et.
 
 - `anahtar-deri-dosya.jpg`: tapu güvenliği, vekâlet, mülkiyet
 - `ev-maketi-altin-para.jpg`: konut kredisi, faiz, peşinat, konut fiyatı, birikim
@@ -21,3 +22,23 @@ Hepsi yapay zekâ ile üretilmiş temsilî görsellerdir; belirli bir satılık 
 - `edirne-tarihi-kopru-1.jpg`: Edirne, Meriç ve Tunca, taşkın riski, ulaşım
 - `edirne-tarihi-kopru-2.jpg`: Edirne, Meriç ve Tunca, taşkın riski, ulaşım
 - `edirne-selimiye-gece.jpg`: Edirne haberleri, Edirne konut piyasası, tarihî/tescilli yapı
+- `dukkan-vitrin.jpg`: dükkân, iş yeri, ticari kiralama
+- `edirne-kopru-gun-batimi.jpg`: Edirne, Meriç, bölge haberleri
+- `edirne-selimiye-gun-batimi-2.jpg`: Edirne haberleri, Edirne piyasası
+- `site-maketi-proje.jpg`: proje, ekspertiz, değerleme, imar planı, TOKİ
+- `tarla-arazi-havadan.jpg`: arsa, tarla, arazi, imar
+- `insaat-vinc-aksam.jpg`: inşaat, TOKİ, kentsel dönüşüm, ruhsat
+- `yeni-site-aksam.jpg`: site, apartman, konut, DASK, aidat, sosyal konut
+- `dolma-kalem-bos-kagit.jpg`: sözleşme, imza, taahhüt, beyanname
+- `terazi-hukuk-kitaplari.jpg`: kanun, kiracı ve ev sahibi hakları, dava
+- `sutunlu-bina-gun-batimi.jpg`: Merkez Bankası, faiz kararı, resmî kurum
+- `ev-ve-altin-paralar.jpg`: konut kredisi, faiz, fiyat, birikim
+- `damlayan-musluk.jpg`: su kaçağı, tamirat, kiracı rehberi
+- `kalorifer-petek-vanasi.jpg`: ısınma, enerji, aidat, kış bakımı
+- `tasinma-kolileri-salon.jpg`: taşınma, kiradan çıkış, yeni ev
+- `kapida-ev-anahtarligi.jpg`: ev teslimi, ilk ev, güvenlik, takip çağrısı
+- `ahsap-kepenkli-pencere.jpg`: eski ev, tarihî ve tescilli yapı, tadilat
+- `ev-ve-altin-paralar-2.jpg`: konut kredisi, peşinat, birikim
+- `sutunlu-bina-2.jpg`: banka, BDDK, resmî kurum
+- `terazi-2.jpg`: mevzuat, haklar, dava
+- `dolma-kalem-2.jpg`: sözleşme, imza, başvuru
