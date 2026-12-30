@@ -1,9 +1,9 @@
 {
- "aciklama": "Edirne ve çevresinde ev fiyatları bir yılda ne kadar arttı?\n\nUzunköprü TOKİ kurası, DASK’ta yeni sınır, kira geliri vergisi ve krediyi erken kapatma için kaydırın.\n\n2027’de ev almayı düşünüyor musunuz? Yorumlara yazın.",
+ "aciklama": "Edirne ve çevresinde ev fiyatları bir yılda ne kadar arttı?\n\nEdirne’deki riskli yapılar, DASK’ta yeni sınır, kira geliri vergisi ve krediyi erken kapatma için kaydırın.\n\n2027’de ev almayı düşünüyor musunuz? Yorumlara yazın.",
  "etiketler": [
   "#edirne",
   "#edirneemlak",
-  "#uzunköprü",
+  "#kentseldönüşüm",
   "#dask",
   "#konutkredisi"
  ],
@@ -17,12 +17,12 @@
    "fotograf": "fotograflar/edirne-eski-cami.jpg"
   },
   {
-   "etiket": "UZUNKÖPRÜ • TOKİ",
-   "baslik": "8 konuta 319 aday",
-   "metin": "Mescit Mahallesi’ndeki 8 konutun kura günü 29 Aralık’tı. Listede ilk kurada ev çıkmayan 319 hak sahibi vardı.",
-   "kaynak": "TOKİ • Uzunköprü Kurası",
-   "kaynak_url": "https://www.batiekspres.com/edirne/toki-den-edirne-merkez-ve-uzunkopru-ye-yeni-adim-230726",
-   "fotograf": "fotograflar/toplu-konut-insaati.jpg"
+   "etiket": "EDİRNE • RİSKLİ YAPI",
+   "baslik": "Edirne’de 22 riskli yapı",
+   "metin": "2026’da 22 yapı riskli bulundu. Hak sahiplerine hane başına ayda 4.500 TL kira yardımı veriliyor. Veri kasım ayına ait.",
+   "kaynak": "Çevre İl Müdürlüğü • Kasım 2026",
+   "kaynak_url": "https://www.gundemedirne.com/edirne-nin-cevre-ve-imar-raporu-aciklandi/32617",
+   "fotograf": "fotograflar/edirne-tarihi-kopru-2.jpg"
   },
   {
    "etiket": "DEPREM SİGORTASI",
