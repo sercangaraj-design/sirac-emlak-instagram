@@ -1,11 +1,68 @@
-{"aciklama": "Uzunköprü’de 8 TOKİ evi için 319 kişi kuraya girdi.\n\n2026’nın ilk 9 ayında ev aldıysanız dikkat: Emlak vergisi bildirimi için bugün son gün!\n\nKiracıyı ve ev sahibini ilgilendiren yeni yıl bilgileri için kaydırın.\n\nSiz bu yıl ev aldınız mı? Yorumlara yazın.",
-"etiketler": ["#edirne", "#edirneemlak", "#uzunköprü", "#toki", "#emlakvergisi"],
-"bilgiler": [
-{"etiket": "EDİRNE • UZUNKÖPRÜ", "baslik": "8 TOKİ evine 319 aday", "metin": "Kura 29 Aralık’ta çekildi. Evi belli olanlar 11 ile 15 Ocak arasında Ziraat Bankası’nda sözleşme imzalayacak.", "kaynak": "TOKİ • 29 Aralık 2026 kurası", "kaynak_url": "https://www.milligazete.com.tr/edirne-uzunkopru-toki-kura-sonuclari-8-konutun-isim-listesi-daire-numaralari-ve-sozlesme-tarihleri", "fotograf": "fotograflar/toplu-konut-insaati.jpg"},
-{"etiket": "EMLAK VERGİSİ", "baslik": "Ev alanlar, bugün son gün", "metin": "2026’nın ilk 9 ayında ev ya da arsa aldıysanız belediyeye bildirimi bugün verin. Geciken ceza ödeyebilir.", "kaynak": "Emlak Vergisi Kanunu • Madde 23", "kaynak_url": "https://www.nefes.com.tr/ev-ve-arsa-sahipleri-icin-son-iki-gun-bildirmeyen-ceza-odeyecek-174606", "fotograf": "fotograflar/edirne-eski-cami.jpg"},
-{"etiket": "KİRA ANLAŞMAZLIĞI", "baslik": "Arabulucu ücreti değişiyor", "metin": "Kira ve tahliye görüşmesi anlaşmayla biterse arabulucu ücreti 1 Ocak’tan itibaren genelde en az 12.000 TL.", "kaynak": "Resmî Gazete • 29.12.2026", "kaynak_url": "https://www.alomaliye.com/2026/12/29/2027-yili-arabuluculuk-asgari-ucret-tarifesi/", "fotograf": "fotograflar/terazi-hukuk-kitaplari.jpg"},
-{"etiket": "OCAK KİRA ZAMMI", "baslik": "Yeni oran 4 Ocak’ta", "metin": "Ocakta yenilenen konut kiralarında uygulanacak en yüksek artış, pazartesi saat 10.00’da belli olacak.", "kaynak": "TÜİK • Enflasyon takvimi", "kaynak_url": "https://www.cnnturk.com/ekonomi/aralik-ayi-enflasyonu-ne-zaman-aciklanacak-emekli-ve-memur-zammi-kira-artisi-o-gun-netlesecek-tuik-enflasyon-verisi-4-ocakta-saat-kacta-3517464", "fotograf": "fotograflar/ev-ve-altin-paralar-2.jpg"},
-{"etiket": "DOĞRU MU YANLIŞ MI?", "baslik": "Ev satılırsa kiracı çıkar mı?", "metin": "Hemen çıkmaz, sözleşme yeni sahiple sürer. Yeni sahip eve ihtiyacı varsa 1 ay içinde bildirir, 6 ay sonra dava açabilir.", "kaynak": "Borçlar Kanunu • Madde 310, 351", "kaynak_url": "https://hukukcularevi.com/oturdugum-ev-satildi-sozlesmem-gecerli-mi-satis-kirayi-bozmaz/", "fotograf": "fotograflar/tasinma-kolileri-salon.jpg"},
-{"etiket": "KİRA GELİRİ VERGİSİ", "baslik": "Sınır yılda 58.000 TL", "metin": "2026’da evden aldığı kira bunu aşan, martta beyanname verir. Örnek: Ayda 5.000 TL kira yılda 60.000 TL eder.", "kaynak": "Gelir İdaresi • 2026 istisnası", "kaynak_url": "https://www.verginet.net/dtt/11/Vergi-Sirkuleri-2026-1.aspx", "fotograf": "fotograflar/dolma-kalem-bos-kagit.jpg"},
-{"etiket": "SIRAÇ EMLAK", "baslik": "2026’yı birlikte kapattık", "metin": "Bu yıl ev alan bir arkadaşına hemen gönder, bilgileri kaydet. Yeni yılda da Edirne emlakı için bizi takip et.", "kaynak": "Sıraç Emlak • Edirne", "kaynak_url": "https://www.instagram.com/edirnesiracemlak/", "fotograf": "fotograflar/sehir-manzarali-salon.jpg"}
-]}
+{
+ "aciklama": "Edirne’de bu yıl ev aldıysanız dikkat: Emlak vergisi bildirimi için bugün son gün olabilir!\n\n2026’nın ilk 9 ayında alanlar bugün belediyeye bildirim vermeli. Sonradan alanların süresi 3 ay.\n\nKiracıyı ve ev sahibini ilgilendiren yeni yıl bilgileri için kaydırın.\n\nSiz bu yıl ev aldınız mı? Yorumlara yazın.",
+ "etiketler": [
+  "#edirne",
+  "#edirneemlak",
+  "#emlakvergisi",
+  "#kiracıhakları",
+  "#evsahibi"
+ ],
+ "bilgiler": [
+  {
+   "etiket": "EDİRNE • BUGÜN SON GÜN",
+   "baslik": "Edirne’de ev aldınız mı?",
+   "metin": "2026’nın ilk 9 ayında ev ya da arsa aldıysanız belediyeye bildirimi bugün verin. Geciken ceza ödeyebilir.",
+   "kaynak": "Emlak Vergisi Kanunu • Madde 23",
+   "kaynak_url": "https://www.nefes.com.tr/ev-ve-arsa-sahipleri-icin-son-iki-gun-bildirmeyen-ceza-odeyecek-174606",
+   "fotograf": "fotograflar/selimiye-gun-batimi.jpg"
+  },
+  {
+   "etiket": "EMLAK VERGİSİ",
+   "baslik": "Ekimden sonra alana 3 ay",
+   "metin": "Ekim, kasım ya da aralıkta alanların süresi 3 ay. Örnek: 15 Ekim’de ev alan için son gün 15 Ocak 2027.",
+   "kaynak": "Emlak Vergisi Kanunu • Madde 23",
+   "kaynak_url": "https://www.endeks24.com/ilk-dokuz-ayda-ev-alanlarin-emlak-vergisi-bildirimi-icin-son-gun-31-aralik",
+   "fotograf": "fotograflar/edirne-eski-cami.jpg"
+  },
+  {
+   "etiket": "KİRA ANLAŞMAZLIĞI",
+   "baslik": "Arabulucu ücreti değişiyor",
+   "metin": "Kira ve tahliye görüşmesi anlaşmayla biterse arabulucu ücreti 1 Ocak’tan itibaren genelde en az 12.000 TL.",
+   "kaynak": "Resmî Gazete • 29.12.2026",
+   "kaynak_url": "https://www.alomaliye.com/2026/12/29/2027-yili-arabuluculuk-asgari-ucret-tarifesi/",
+   "fotograf": "fotograflar/terazi-hukuk-kitaplari.jpg"
+  },
+  {
+   "etiket": "OCAK KİRA ZAMMI",
+   "baslik": "Yeni oran 4 Ocak’ta",
+   "metin": "Ocakta yenilenen konut kiralarında uygulanacak en yüksek artış, pazartesi saat 10.00’da belli olacak.",
+   "kaynak": "TÜİK • Enflasyon takvimi",
+   "kaynak_url": "https://www.cnnturk.com/ekonomi/aralik-ayi-enflasyonu-ne-zaman-aciklanacak-emekli-ve-memur-zammi-kira-artisi-o-gun-netlesecek-tuik-enflasyon-verisi-4-ocakta-saat-kacta-3517464",
+   "fotograf": "fotograflar/ev-ve-altin-paralar-2.jpg"
+  },
+  {
+   "etiket": "DOĞRU MU YANLIŞ MI?",
+   "baslik": "Ev satılırsa kiracı çıkar mı?",
+   "metin": "Hemen çıkmaz, sözleşme yeni sahiple sürer. Yeni sahip eve ihtiyacı varsa 1 ay içinde bildirir, 6 ay sonra dava açabilir.",
+   "kaynak": "Borçlar Kanunu • Madde 310, 351",
+   "kaynak_url": "https://hukukcularevi.com/oturdugum-ev-satildi-sozlesmem-gecerli-mi-satis-kirayi-bozmaz/",
+   "fotograf": "fotograflar/tasinma-kolileri-salon.jpg"
+  },
+  {
+   "etiket": "KİRA GELİRİ VERGİSİ",
+   "baslik": "Sınır yılda 58.000 TL",
+   "metin": "2026’da evden aldığı kira bunu aşan, martta beyanname verir. Örnek: Ayda 5.000 TL kira yılda 60.000 TL eder.",
+   "kaynak": "Gelir İdaresi • 2026 istisnası",
+   "kaynak_url": "https://www.verginet.net/dtt/11/Vergi-Sirkuleri-2026-1.aspx",
+   "fotograf": "fotograflar/dolma-kalem-bos-kagit.jpg"
+  },
+  {
+   "etiket": "SIRAÇ EMLAK",
+   "baslik": "2026’yı birlikte kapattık",
+   "metin": "Bu yıl ev alan bir arkadaşına hemen gönder, bilgileri kaydet. Yeni yılda da Edirne emlakı için bizi takip et.",
+   "kaynak": "Sıraç Emlak • Edirne",
+   "kaynak_url": "https://www.instagram.com/edirnesiracemlak/",
+   "fotograf": "fotograflar/sehir-manzarali-salon.jpg"
+  }
+ ]
+}
