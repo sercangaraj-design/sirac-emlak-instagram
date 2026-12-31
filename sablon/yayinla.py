@@ -60,12 +60,14 @@ def main():
 def gonderi(ad, adet, t, an, saat):
     g = K / "gunler" / ad; f = g / "gonderi.json"; kilit = g / "yayin.json"
     if adet == 7:
-        if saat in (8, 9) and os.environ.get("BEKLET") and f.exists() and json.loads(f.read_text("utf-8")).get("onay") is True:
-            kalan = (an.replace(hour=10, minute=0, second=5, microsecond=0) - an).total_seconds()
-            print(f"Onaylı. Saat 10.00 bekleniyor ({int(kalan // 60)} dakika).", flush=True)
-            time.sleep(max(0, float(os.environ.get("KALAN") or kalan))); saat = 10
+        # gonderi.json içinde "saat": 9 yazıyorsa o gün 9.00'da, yoksa her zamanki gibi 10.00'da çıkar
+        ilk = 9 if f.exists() and json.loads(f.read_text("utf-8")).get("saat") == 9 else 10
+        if 8 <= saat < ilk and os.environ.get("BEKLET") and f.exists() and json.loads(f.read_text("utf-8")).get("onay") is True:
+            kalan = (an.replace(hour=ilk, minute=0, second=5, microsecond=0) - an).total_seconds()
+            print(f"Onaylı. Saat {ilk}.00 bekleniyor ({int(kalan // 60)} dakika).", flush=True)
+            time.sleep(max(0, float(os.environ.get("KALAN") or kalan))); saat = ilk
             git("pull", "--rebase", "origin", "main")  # beklerken onay geri alınmış ya da içerik değişmiş olabilir
-        if not 10 <= saat < 22: return "Paylaşım saati değil (10.00-22.00)."
+        if not ilk <= saat < 22: return f"Paylaşım saati değil ({ilk}.00-22.00)."
     if not f.exists(): return "Gönderi yok."
     v = json.loads(f.read_text("utf-8"))
     if v.get("onay") is not True: return "Onay bekleniyor."
