@@ -18,8 +18,8 @@
   },
   {
    "etiket": "EMLAK VERGİSİ",
-   "baslik": "Ekimden sonra alana 3 ay",
-   "metin": "Ekim, kasım ya da aralıkta alanların süresi 3 ay. Örnek: 15 Ekim’de ev alan için son gün 15 Ocak 2027.",
+   "baslik": "Son 3 ayda mı aldınız?",
+   "metin": "Ekim, kasım ya da aralıkta ev alanın 3 ay süresi var. Örnek: 15 Ekim’de alana son gün 15 Ocak 2027.",
    "kaynak": "Emlak Vergisi Kanunu • Madde 23",
    "kaynak_url": "https://www.endeks24.com/ilk-dokuz-ayda-ev-alanlarin-emlak-vergisi-bildirimi-icin-son-gun-31-aralik",
    "fotograf": "fotograflar/edirne-eski-cami.jpg"
