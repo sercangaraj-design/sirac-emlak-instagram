@@ -1,0 +1,68 @@
+{
+ "aciklama": "Evini kiraya verenler dikkat: Vergisiz kira sınırı 74.000 TL oldu!\n\nSatış kazancı, tapu ücreti ve Edirne’de kredili ev oranı da burada. Kaydırın.\n\nBir de soru: Bahçeli küçük ev mi, balkonlu geniş daire mi? Yorumlara yazın.",
+ "etiketler": [
+  "#edirne",
+  "#edirneemlak",
+  "#kirageliri",
+  "#tapu",
+  "#evsahibi"
+ ],
+ "bilgiler": [
+  {
+   "etiket": "EDİRNE • EV SAHİPLERİ",
+   "baslik": "Evini kiraya verdin mi?",
+   "metin": "Vergisiz kira sınırı yılda 58.000 TL’den 74.000 TL’ye çıktı. Yeni sınır, 2027’de alınan ev kiraları için geçerli.",
+   "kaynak": "Resmî Gazete • 31.12.2026",
+   "kaynak_url": "https://www.cnbce.com/gayrimenkul/evini-satan-ve-kiraya-verenler-dikkat-2027de-iki-vergi-siniri-degisti-h45260",
+   "fotograf": "fotograflar/edirne-selimiye-gece.jpg"
+  },
+  {
+   "etiket": "EVİNİ SATACAKLAR",
+   "baslik": "150.000 değil, 190.000 TL",
+   "metin": "Evini aldıktan sonra 5 yıl dolmadan satan için vergisiz kazanç sınırı 2027’de 190.000 TL’ye yükseldi.",
+   "kaynak": "Resmî Gazete • 31.12.2026",
+   "kaynak_url": "https://www.emlakdream.com/evini-satan-ve-kiraya-verenler-dikkat-2027-yili-vergi-istisnalari-belli-oldu/",
+   "fotograf": "fotograflar/hesap-makinesi-kalem.jpg"
+  },
+  {
+   "etiket": "TAPU MASRAFI",
+   "baslik": "Tapuda ücret de arttı",
+   "metin": "Döner sermaye ücretinin temel tutarı 2.227 TL’den 2.847 TL’ye çıktı. Ödenecek tutar tapu müdürlüğüne göre değişir.",
+   "kaynak": "Tapu döner sermaye • 2027",
+   "kaynak_url": "https://www.emlakmanset.com/2027de-tapu-emlak-vergisi-ve-emlakci-harclari-artti.html",
+   "fotograf": "fotograflar/muhurlu-resmi-evrak.jpg"
+  },
+  {
+   "etiket": "EDİRNE • KREDİLİ SATIŞ",
+   "baslik": "100 evin 15’i kredili",
+   "metin": "Kasımda Edirne’de satılan 562 evin 82’si krediyle alındı. Türkiye’de ise her 100 evin 18’i kredili satıldı.",
+   "kaynak": "TÜİK • Kasım 2026",
+   "kaynak_url": "https://www.cnnturk.com/yerel-haberler/edirne/edirnede-kasimda-562-konut-85-isyeri-satildi-3508459",
+   "fotograf": "fotograflar/banka-binasi-gece.jpg"
+  },
+  {
+   "etiket": "SİZCE HANGİSİ?",
+   "baslik": "Bahçe mi, balkon mu?",
+   "metin": "Bahçeli küçük bir ev mi, balkonlu geniş bir daire mi? Siz hangisini seçerdiniz? Yorumlara yazın.",
+   "kaynak": "Sıraç Emlak • Sizce?",
+   "kaynak_url": "https://www.instagram.com/edirnesiracemlak/",
+   "fotograf": "fotograflar/anahtar-uzatan-el.jpg"
+  },
+  {
+   "etiket": "GÜNÜN GÜLÜMSEMESİ",
+   "baslik": "Musluk her şeyi anlattı",
+   "metin": "Satıcı “Hiç masrafı yok” dedi. Tam o sırada musluk damladı. Ev gezerken muslukları da açın.",
+   "kaynak": "Sıraç Emlak • Gülümseten an",
+   "kaynak_url": "https://www.instagram.com/edirnesiracemlak/",
+   "fotograf": "fotograflar/damlayan-musluk.jpg"
+  },
+  {
+   "etiket": "SIRAÇ EMLAK",
+   "baslik": "Ev sahibine gönder",
+   "metin": "Bu yıl evini satacak ya da kiraya verecek birini tanıyor musun? Gönder, kaydet, bizi takip et.",
+   "kaynak": "Sıraç Emlak • Edirne",
+   "kaynak_url": "https://www.instagram.com/edirnesiracemlak/",
+   "fotograf": "fotograflar/ev-maketi-altin-para.jpg"
+  }
+ ]
+}
